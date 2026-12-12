@@ -1,0 +1,5 @@
+ollama
+pydantic
+watchdog
+PyMuPDF
+python-docx

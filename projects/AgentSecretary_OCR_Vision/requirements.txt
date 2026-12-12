@@ -1,0 +1,7 @@
+ollama
+pydantic
+watchdog
+pytesseract
+PyMuPDF
+python-docx
+Pillow

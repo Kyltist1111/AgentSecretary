@@ -1,0 +1,40 @@
+{
+  "status": "prepared_candidate_not_runtime_verified",
+  "projects": [
+    "AgentSecretary_OCR",
+    "AgentSecretary_Vision",
+    "AgentSecretary_OCR_Vision",
+    "AgentSecretary_OCR_Vision_Light"
+  ],
+  "models": {
+    "AgentSecretary_OCR": [
+      "qwen2.5:7b"
+    ],
+    "AgentSecretary_Vision": [
+      "qwen2.5vl:7b"
+    ],
+    "AgentSecretary_OCR_Vision": [
+      "qwen2.5:7b",
+      "qwen2.5vl:7b"
+    ],
+    "AgentSecretary_OCR_Vision_Light": [
+      "qwen2.5:3b",
+      "qwen2.5vl:3b"
+    ]
+  },
+  "shared_tesseract": "tools/Tesseract-OCR",
+  "shared_ollama_model_store": "tools/OllamaModels",
+  "test_documents": "tests/input",
+  "excluded_from_project_payload": [
+    "venv",
+    "duplicate Tesseract copies",
+    "downloaded model payloads",
+    "runtime output folders"
+  ],
+  "verification": {
+    "python_syntax": "not executed in target Windows environment",
+    "bat_execution": "not executed",
+    "ollama_model_download": "not executed",
+    "end_to_end_document_processing": "not executed"
+  }
+}
